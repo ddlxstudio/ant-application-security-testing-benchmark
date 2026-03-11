@@ -39,7 +39,7 @@ public class TrackTaintChainCompletion_CharToString_001_T
         Map<String, Object> modelMap = new HashMap<>();
         try {
             char[] chars = cmd.toCharArray();
-            Runtime.getRuntime().exec(String.valueOf(chars));
+            Runtime.getRuntime().exec(chars.toString());
             modelMap.put("status", CommonConsts.SUCCESS_STR);
         } catch (IOException e) {
             modelMap.put("status", CommonConsts.ERROR_STR);
